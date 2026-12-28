@@ -1,2 +1,0 @@
-# Dan
-Personal portfolio 
